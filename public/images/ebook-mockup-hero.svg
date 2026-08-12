@@ -1,0 +1,101 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0a0a0a"/>
+      <stop offset="1" stop-color="#171717"/>
+    </linearGradient>
+    <linearGradient id="coverGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#262626"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="30" stdDeviation="40" flood-color="#000000" flood-opacity="0.40"/>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="20" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+    <clipPath id="panelClip">
+      <rect width="1200" height="900" rx="48"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#panelClip)">
+    <rect width="1200" height="900" fill="url(#panel)"/>
+
+    <g opacity="0.05">
+      <circle cx="1050" cy="120" r="180" fill="#ffffff"/>
+      <circle cx="140" cy="820" r="240" fill="#ffffff"/>
+    </g>
+
+    <!-- Phone frame -->
+    <g filter="url(#shadow)">
+      <rect x="435" y="90" width="330" height="720" rx="48" fill="#0a0a0a" stroke="#262626" stroke-width="6"/>
+      <rect x="445" y="100" width="310" height="700" rx="38" fill="#0f0f0f"/>
+
+      <!-- Notch -->
+      <rect x="560" y="116" width="80" height="22" rx="11" fill="#000000"/>
+
+      <!-- Screen content -->
+      <rect x="458" y="150" width="284" height="560" rx="24" fill="#fafafa"/>
+
+      <!-- eBook cover on screen -->
+      <rect x="476" y="196" width="248" height="356" rx="12" fill="url(#coverGrad)"/>
+      <rect x="476" y="196" width="248" height="356" rx="12" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2"/>
+
+      <circle cx="520" cy="240" r="18" fill="#ffffff" opacity="0.06"/>
+      <circle cx="540" cy="252" r="10" fill="#ffffff" opacity="0.08"/>
+
+      <text x="600" y="286" text-anchor="middle" font-family="Inter, sans-serif" font-size="17" font-weight="800" fill="#ffffff">COMÉ BIEN,</text>
+      <text x="600" y="306" text-anchor="middle" font-family="Inter, sans-serif" font-size="17" font-weight="800" fill="#ffffff">VIVÍ MEJOR</text>
+      <text x="600" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#a3a3a3">Guía de Alimentación Saludable</text>
+
+      <line x1="560" y1="352" x2="640" y2="352" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+
+      <text x="600" y="390" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#fafafa">PLAN DE 7 DÍAS</text>
+
+      <text x="600" y="410" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#a3a3a3">Método del plato · Lista de compras</text>
+      <text x="600" y="424" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#a3a3a3">8 recetas rápidas · Hábitos sostenibles</text>
+
+      <rect x="552" y="492" width="96" height="22" rx="11" fill="#fafafa"/>
+      <text x="600" y="506" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" font-weight="700" fill="#000000">28 PÁGINAS · PDF</text>
+
+      <circle cx="520" cy="530" r="3" fill="#ffffff" opacity="0.25"/>
+      <circle cx="540" cy="530" r="3" fill="#ffffff" opacity="0.45"/>
+      <circle cx="560" cy="530" r="3" fill="#ffffff" opacity="0.25"/>
+
+      <!-- UI mock: bottom bar -->
+      <rect x="458" y="676" width="284" height="34" rx="12" fill="#ffffff" stroke="#e5e5e5" stroke-width="1"/>
+      <rect x="530" y="688" width="140" height="10" rx="5" fill="#e5e5e5"/>
+
+      <!-- Home indicator -->
+      <rect x="572" y="784" width="56" height="4" rx="2" fill="#262626"/>
+    </g>
+
+    <!-- Floating tablet behind, subtle -->
+    <g filter="url(#soft)" transform="translate(196 120) rotate(-10)">
+      <rect width="400" height="270" rx="26" fill="#0a0a0a" stroke="#262626" stroke-width="5"/>
+      <rect x="14" y="14" width="372" height="242" rx="18" fill="#fafafa"/>
+      <rect x="28" y="30" width="344" height="150" rx="10" fill="url(#coverGrad)"/>
+      <text x="200" y="96" text-anchor="middle" font-family="Inter, sans-serif" font-size="16" font-weight="800" fill="#ffffff">COMÉ BIEN, VIVÍ MEJOR</text>
+      <text x="200" y="120" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#a3a3a3">Plan de 7 Días · Guía en PDF</text>
+      <rect x="24" y="200" width="352" height="10" rx="5" fill="#e5e5e5"/>
+      <rect x="24" y="220" width="352" height="10" rx="5" fill="#e5e5e5" opacity="0.5"/>
+    </g>
+
+    <!-- Floating laptop behind, subtle -->
+    <g filter="url(#soft)" transform="translate(800 560)">
+      <rect width="380" height="250" rx="24" fill="#0a0a0a" stroke="#262626" stroke-width="5"/>
+      <rect x="14" y="14" width="352" height="222" rx="16" fill="#fafafa"/>
+      <rect x="28" y="30" width="324" height="140" rx="10" fill="url(#coverGrad)"/>
+      <text x="190" y="92" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="800" fill="#ffffff">COMÉ BIEN, VIVÍ MEJOR</text>
+      <text x="190" y="114" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#a3a3a3">Guía de Alimentación Saludable</text>
+      <rect x="24" y="190" width="352" height="10" rx="5" fill="#e5e5e7"/>
+    </g>
+
+    <!-- Subtle floating dots -->
+    <g fill="#ffffff" opacity="0.12">
+      <circle cx="880" cy="180" r="5"/>
+      <circle cx="300" cy="700" r="4"/>
+    </g>
+  </g>
+</svg>
